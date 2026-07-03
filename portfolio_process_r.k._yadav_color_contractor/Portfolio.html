@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Portfolio & Process | R.K. Yadav Color Contractor</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Work+Sans:wght@600;700&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Work+Sans:wght@100..900&display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .before-after-container {
+            position: relative;
+            overflow: hidden;
+            aspect-ratio: 16/9;
+        }
+        .after-image {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            clip-path: inset(0 0 0 50%);
+        }
+        .slider-handle {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            width: 4px;
+            background: white;
+            cursor: ew-resize;
+            transform: translateX(-50%);
+            z-index: 10;
+        }
+        .slider-handle::after {
+            content: '↔';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 40px;
+            height: 40px;
+            background: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-fixed": "#a6f2d1",
+                        "on-primary-container": "#7c839b",
+                        "secondary-fixed": "#dde1ff",
+                        "on-secondary-fixed-variant": "#173bab",
+                        "primary-container": "#131b2e",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-on-surface": "#eff1f3",
+                        "error": "#ba1a1a",
+                        "surface-bright": "#f7f9fb",
+                        "background": "#f7f9fb",
+                        "secondary": "#3755c3",
+                        "on-tertiary": "#ffffff",
+                        "primary-fixed": "#dae2fd",
+                        "inverse-surface": "#2d3133",
+                        "outline-variant": "#c6c6cd",
+                        "on-error": "#ffffff",
+                        "on-primary-fixed": "#131b2e",
+                        "surface-container-highest": "#e0e3e5",
+                        "tertiary": "#000000",
+                        "on-surface-variant": "#45464d",
+                        "outline": "#76777d",
+                        "primary": "#000000",
+                        "on-secondary-fixed": "#001453",
+                        "inverse-primary": "#bec6e0",
+                        "tertiary-fixed-dim": "#8bd6b6",
+                        "on-tertiary-fixed-variant": "#00513b",
+                        "surface-tint": "#565e74",
+                        "on-tertiary-container": "#479175",
+                        "secondary-fixed-dim": "#b8c4ff",
+                        "tertiary-container": "#002116",
+                        "surface-container-low": "#f2f4f6",
+                        "surface-container-high": "#e6e8ea",
+                        "on-background": "#191c1e",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed-variant": "#3f465c",
+                        "on-primary": "#ffffff",
+                        "surface": "#f7f9fb",
+                        "error-container": "#ffdad6",
+                        "surface-variant": "#e0e3e5",
+                        "on-error-container": "#93000a",
+                        "primary-fixed-dim": "#bec6e0",
+                        "on-tertiary-fixed": "#002116",
+                        "on-surface": "#191c1e",
+                        "surface-dim": "#d8dadc",
+                        "secondary-container": "#708cfd",
+                        "surface-container": "#eceef0",
+                        "on-secondary-container": "#00217a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "base": "8px",
+                        "margin-mobile": "20px",
+                        "margin-desktop": "64px",
+                        "container-max": "1200px"
+                    },
+                    "fontFamily": {
+                        "label-bold": ["Inter"],
+                        "button": ["Work Sans"],
+                        "body-md": ["Inter"],
+                        "display-lg": ["Work Sans"],
+                        "display-lg-mobile": ["Work Sans"],
+                        "body-lg": ["Inter"],
+                        "headline-md": ["Work Sans"],
+                        "headline-lg": ["Work Sans"]
+                    },
+                    "fontSize": {
+                        "label-bold": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "button": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "display-lg": ["56px", {"lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "display-lg-mobile": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-surface text-on-surface font-body-md">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-md shadow-sm">
+<div class="flex justify-between items-center h-20 px-margin-desktop max-w-container-max mx-auto">
+<div class="text-headline-md font-headline-md font-bold text-primary">R.K. Yadav Color Contractor</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant hover:text-primary transition-colors text-body-md font-body-md" href="#">Home</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-body-md font-body-md" href="#">Services</a>
+<a class="text-secondary font-bold border-b-2 border-secondary text-body-md font-body-md" href="#">Portfolio</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-body-md font-body-md" href="#">Contact</a>
+</div>
+<div class="flex gap-4">
+<button class="bg-primary text-on-primary px-6 py-3 font-button text-button active:scale-95 transition-transform">Call Now</button>
+<button class="border-1.5 border-primary text-primary px-6 py-3 font-button text-button active:scale-95 transition-transform hover:bg-surface-container-low">WhatsApp</button>
+</div>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative h-[614px] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Expert Painting" class="w-full h-full object-cover grayscale-[0.2] brightness-[0.4]" data-alt="A close-up shot of a professional painter's hand using a high-quality brush to apply a smooth layer of charcoal grey paint onto a textured interior wall. The lighting is focused and cinematic, highlighting the fine bristles and the consistent paint texture. The overall aesthetic is premium and architectural, with a clean, high-contrast color palette of deep grays and bright highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmxAZkvQ20LW01wZXY1L6RJEjpS7ANnuGk0-YY97P-jjeZRNMk6l0eRZ-Et--3WY_xRtIwrOnmLTFxtxsjDZfcyEXoRU4SK0oqZlkW_2k67LLhC9gVyV14AxefmGcve_Y6mQxnRK32kUdphrY3ZL8nNxtAKPgKm4NJSgBCDvYVUqhb_ZyYK510-AqSnsV3UxOdWv3SaCLlujdKofyUiUG98x9PuzUFFspWo7c3Y3hfLPZ3Jvf5yZQqZzTLCVLGTCFQGh8wgo2anzA"/>
+</div>
+<div class="relative z-10 text-center max-w-4xl px-margin-mobile">
+<h1 class="text-white font-display-lg text-display-lg mb-6">Excellence in Every Brushstroke</h1>
+<p class="text-white/80 font-body-lg text-body-lg">Showcasing the precision and mastery of R.K. Yadav's premium painting solutions.</p>
+</div>
+</section>
+<!-- Our Manual Craftsmanship Section -->
+<section class="py-32 bg-white">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div>
+<span class="text-secondary font-label-bold text-label-bold tracking-widest uppercase mb-4 block">The Process</span>
+<h2 class="font-headline-lg text-display-lg-mobile md:text-headline-lg mb-8">Our Manual Craftsmanship</h2>
+<p class="text-on-surface-variant mb-12 leading-relaxed">Precision is not just a standard; it is our identity. Unlike automated finishes, our hand-applied techniques ensure every corner, texture, and edge receives dedicated attention. We treat every wall as a canvas for premium quality.</p>
+<div class="space-y-8">
+<div class="flex gap-6 items-start">
+<div class="bg-secondary-fixed p-4 rounded-full">
+<span class="material-symbols-outlined text-secondary">brush</span>
+</div>
+<div>
+<h4 class="font-bold text-headline-md mb-2">Detailed Surface Prep</h4>
+<p class="text-on-surface-variant">Thorough scraping, sanding, and priming to create the perfect foundation for color longevity.</p>
+</div>
+</div>
+<div class="flex gap-6 items-start">
+<div class="bg-secondary-fixed p-4 rounded-full">
+<span class="material-symbols-outlined text-secondary">texture</span>
+</div>
+<div>
+<h4 class="font-bold text-headline-md mb-2">Layering Mastery</h4>
+<p class="text-on-surface-variant">Multi-stage application process for depth of color and uniform texture across all surfaces.</p>
+</div>
+</div>
+<div class="flex gap-6 items-start">
+<div class="bg-secondary-fixed p-4 rounded-full">
+<span class="material-symbols-outlined text-secondary">verified</span>
+</div>
+<div>
+<h4 class="font-bold text-headline-md mb-2">Final Inspection</h4>
+<p class="text-on-surface-variant">A rigorous 20-point quality check to ensure a flawless, commercial-grade finish.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="space-y-4 pt-12">
+<img alt="Manual Craft" class="w-full aspect-[3/4] object-cover rounded-lg shadow-lg" data-alt="A focused vertical shot of a painter's workspace, showing various high-end brushes, paint swatches, and a precisely mixed bucket of off-white paint. The background is a clean, modern apartment interior under natural sunlight. The lighting is bright and crisp, highlighting the professional nature of the tools and the serene, upscale environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdF55O4nQCx74cR-AXCIt-P-NAWZ0qod0RnhjdRJQ9ue71BsYe2xfWUYFkGfG1uvnESngDOBtQSJsEYrmdkTxhcJDWeZ5PwxV8fb45CzOoWavRDwi_RmMie4Wng5Xcf5KTAoI61AnIhoXJDGzykOaByqQn-vNlYJq3YBaP-37Tt3RXvyJXnpLqVmWZORI2mS2n3W78OH3VBMGEO8dC_B7WMkiBSSJNS_-kO2YJbrFSQBfaYUeshP8AWdbTHJopTUnO1Aurv6b1O6E"/>
+<img alt="Detail Work" class="w-full aspect-square object-cover rounded-lg shadow-lg" data-alt="Macro photography of a worker meticulously applying plaster to a wall corner with a metal spatula. The scene is illuminated by warm, directional light that reveals the fine texture of the plaster and the steady, expert movement of the hand. The color palette is composed of soft neutrals, creams, and the metallic sheen of the tool, emphasizing the craft and detail." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwSSa6sQlh88zCb7F0T13Dvt2cHIQXlGgsofF9vIuR28FDO6xOh8LHCo8ZcXLQpfTiSDvTNSRwSSZBQaaT5ESm0b0zzwlz5Ca1PBMIOi4lcwBlATtyHZ7ODjmjBd3l3k9dG509v-oc7nzjrxFsYk7axf-1YA7BXrQynPdXgt12ZoQKtR7gPrjzrDpePmbpKWJlXg8AUUjnMzdj5SWX_myb2dMY3AtM4uvPOUx-6Ay0olbgXLcLA_kZ4JQzvAiTtc8zgEkVtcNn3Gw"/>
+</div>
+<div class="space-y-4">
+<img alt="Final Finish" class="w-full aspect-square object-cover rounded-lg shadow-lg" data-alt="A wide-angle shot of a luxurious living room with freshly painted walls in a sophisticated matte navy blue finish. The sunlight from a large window creates elegant shadows and highlights the perfect, streak-free application of the paint. The room is minimally furnished with high-end designer pieces, reinforcing the premium corporate and residential service theme." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJHFh4oYo1qQhMCB0-RECwHuIvfxVrrA3fGhZk7CnHc_ig5CbWzSf217YE7iieSDYIBtaivFauJExSTqrMqe6pnBT2xD6_ii3IfpFY38W4u11a2gx_QlXjXCPuCBljbPg-XSydOi3mupm_LQPBafXIRa94lhzN6q9eUA78mlc05TOg90k5NYpiJXstxSFqLsULd1IhTIB9rFISXCJ5Vgk5pmnipaeT3qERudy6oQ8JGXWxAFO3yLdWnntlNMckFCj3Q4Hl_-o42F4"/>
+<img alt="Project Site" class="w-full aspect-[3/4] object-cover rounded-lg shadow-lg" data-alt="A professional painter standing in a bright, modern interior hallway, inspecting a finished wall section. He is wearing clean professional work attire. The lighting is high-key and optimistic, focusing on the quality of the finish and the professional demeanor of the craftsman. The aesthetic is clean, minimalist, and very high-end." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUH-KyTnVZhA9ksPnJC6KMbfqKDsJZJ8y6xZ8xBTQjwbbbQuHbjQ68rriQMSiG1X_EMO-_VOdpOTabL-ujfoS80bssnkLoHBCEainbP_Y7en3CWJcKMjrANZHhIt7F8zkBbD094FMWupTuhaQ42rz--OCpUvu8Yv3e0qP2cia9hB7FILESqOuT5pXB9VBYWpr_X3SVSN7PnZiXt3In7ANAd1cumeCuMPCG6_HqBDBDTKHEM7AsVgi2uSg8Xr0i-g1AxcK0QcQd2m8"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Before & After Showcase -->
+<section class="py-32 bg-surface-container-low">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg mb-4">The Transformation</h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto">Witness how we breathe new life into spaces through professional wall repair and premium finishing.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Wall Repair Slider -->
+<div class="bg-white rounded-xl overflow-hidden shadow-sm group">
+<div class="before-after-container" id="slider1">
+<img alt="Before" class="absolute inset-0 w-full h-full object-cover" data-alt="A high-resolution image of a damaged interior wall with visible cracks, peeling paint, and damp spots. The lighting is flat and slightly dim to emphasize the imperfections and the need for repair. The scene represents the typical starting point of a renovation project in an older building, showing aged textures and wear." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIIBdYGipnmlr03rfXRachL7F5NCf706SeseoyRAuv9cMvrp29r6qZERnQziXlS9X19BMbM4IjQHgJDMdTtCQ7ddI758R_MlvMX5TvRVEIBkiBGRxbu2oigYFVduDhxAINPNencyZPW6l-UpBrLVcu8xrfDNy8oNEvrGBliGHqcCj2Q1uBSmQVHoyHzPdMlhRE6hsHZst02gXgtmiMQbkVOlN_Ct_LHYsiossInFCTO5jZhbtF4u95FOilo-JIXbK4Ki67eJMPWAE"/>
+<div class="after-image" id="after1">
+<img alt="After" class="w-full h-full object-cover" data-alt="The same wall section after professional repair and painting, now featuring a perfectly smooth, flawless finish in a light beige matte paint. The lighting is warm and bright, highlighting the restored surface. Modern furniture is subtly visible in the foreground, suggesting a complete and luxurious transformation of the space." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTgpjo6n3HHjmOSyKUr3E_-ci8JpLXq57a3X-ULdmbYzmx8lUY63g6RhuenoFXct-YzpYOsaq4mAKnlpHLOJeI8kkOvG7Ee2f1lrlMWYb0uwYmBHVRQC6hENFIT32a5-sEtMKZh3K6BHf0apoukvi5DfYgt0COipb1JPmKTh5a5ymRM5neEgHnv53JDx18gdpwy2EXC_Mfv3BV8tJzAC7zYiAxuxgSRb4daBZLY9Yiid_DvorTtBAHHn_hNB2lyxuuu5JC63I2jzg"/>
+</div>
+<div class="slider-handle" id="handle1"></div>
+<div class="absolute top-4 left-4 bg-primary/80 text-white px-3 py-1 text-xs font-bold uppercase tracking-wider">Before</div>
+<div class="absolute top-4 right-4 bg-secondary/80 text-white px-3 py-1 text-xs font-bold uppercase tracking-wider">After</div>
+</div>
+<div class="p-8">
+<h3 class="font-bold text-headline-md mb-2">Structural Wall Repair</h3>
+<p class="text-on-surface-variant">Restoring integrity to cracked and damaged surfaces before the final coat.</p>
+</div>
+</div>
+<!-- Texture Finish Slider -->
+<div class="bg-white rounded-xl overflow-hidden shadow-sm group">
+<div class="before-after-container" id="slider2">
+<img alt="Before" class="absolute inset-0 w-full h-full object-cover" data-alt="A close-up of a plain, uninspiring white wall with minor scuffs and a dull finish. The lighting is average, showing a functional but lifeless residential space. This represents the 'Before' state of a project where a client desires a more sophisticated and textured interior design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmABlCqqv1p3wP7PPWet7Zfsw0nRwj4nk0nzW6-LEOAao6wBELtTvI6Bi8NJEYDf9CSeNUwSEtDVvHBqlbtEgeaR6dDgIKiz3RNaTCVygRGBL-iw-xoAiho9wmhQwM4xb3SjBL00dfJvX5dFZ8yxc3zwKDI6FxwEXMj_aOOaOoui9jO8w9rWn5K0X30viZN3F0B5RztfsZk10BS4q9iM6CFyqDbX80d4NTqbjoYuD-z_ewkJnY03gvx3XxwKrEuyGwJuSXjecSbtI"/>
+<div class="after-image" id="after2">
+<img alt="After" class="w-full h-full object-cover" data-alt="A stunning transformation of the plain wall into a luxury metallic texture finish. The wall now has a deep emerald green hue with golden sponged accents that catch the light beautifully. The lighting is dramatic, coming from an accent lamp that highlights the rich, handcrafted texture and premium finish." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCylsxzgtPC1BPj0JatyQC1wWRiUPtCiKgqdzJSn5TFbCq5fbz8lgUZ8wfbddCO1yU5Xck3ftFZftuJwFW_j6xl4MrBudE39IStm75_PnUwNJRtl5-uMLH_T4JEIrfxaKn71Az59XSKf8CBgf8RnqWbxrs-Ze0bmtRSrfjS1c-8Iyp_PS3C3-B46vXGKnuZsevgKvoVn6Hmelsvj3aa2D66dv6ol4XjF2gciugT4IWoH0mzrbHkueimaC455vBphqZCJR6H7EPEPwY"/>
+</div>
+<div class="slider-handle" id="handle2"></div>
+<div class="absolute top-4 left-4 bg-primary/80 text-white px-3 py-1 text-xs font-bold uppercase tracking-wider">Before</div>
+<div class="absolute top-4 right-4 bg-secondary/80 text-white px-3 py-1 text-xs font-bold uppercase tracking-wider">After</div>
+</div>
+<div class="p-8">
+<h3 class="font-bold text-headline-md mb-2">Premium Texture Finishes</h3>
+<p class="text-on-surface-variant">Converting plain surfaces into sophisticated architectural statements.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Bento Grid Portfolio -->
+<section class="py-32 bg-white">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+<div class="max-w-xl">
+<h2 class="font-headline-lg text-headline-lg mb-4">Our Gallery of Excellence</h2>
+<p class="text-on-surface-variant">A curated selection of our residential and commercial masterpieces across the city.</p>
+</div>
+<div class="flex gap-2">
+<button class="bg-surface-container-high px-6 py-2 rounded-full font-label-bold text-label-bold hover:bg-secondary-fixed transition-colors">All Projects</button>
+<button class="bg-surface-container-low px-6 py-2 rounded-full font-label-bold text-label-bold hover:bg-secondary-fixed transition-colors">Residential</button>
+<button class="bg-surface-container-low px-6 py-2 rounded-full font-label-bold text-label-bold hover:bg-secondary-fixed transition-colors">Commercial</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 grid-rows-2 gap-4 h-auto md:h-[800px]">
+<div class="md:col-span-2 md:row-span-2 relative overflow-hidden rounded-xl group">
+<img alt="Luxury Villa" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A majestic wide shot of a modern luxury villa exterior at twilight. The white and charcoal grey paint finish is illuminated by integrated architectural lighting, creating a high-end, sophisticated look. The clean lines of the building are sharp against the deep blue sky, showcasing the precision and premium quality of the exterior painting service." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAXWrAVXmU2iasfEXaJGvtBW2ttZPWUf3vSIceQtxz6_09VAWAZL6yrpeaxwf97_VODfPmH-p6y2qMtEq3hE6Hb-q6J-mxLcTNr2-m_cwD9ORvQcKiMV24oxKrC9J19RDM2ZOfbOSon4DJgbGRFBDyKJ-hlw3rCrHyjs9ABgEek70Wjf-aTbL2KNPYwXhcapLiUJaea5JbHFNnTc5BnebiGdgDvMu-VfAVB3YkGWVGXA5HdU6Ad7l3vuBkF6GlXzokI2fPPDnl_wg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity p-8 flex flex-col justify-end">
+<span class="text-tertiary-fixed font-label-bold text-label-bold">RESIDENTIAL</span>
+<h4 class="text-white font-headline-md">Skyline Villa Estate</h4>
+</div>
+</div>
+<div class="md:col-span-2 relative overflow-hidden rounded-xl group">
+<img alt="Corporate Office" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A vast, minimalist corporate office lobby with soaring ceilings and perfectly uniform off-white walls. The floor is a polished light gray concrete, reflecting the bright, diffused sunlight. The scene is immaculate and professional, emphasizing the large-scale commercial capability and the flawless finish required for high-tier corporate clients." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCm6-kEGhf9vn99Oks3IKESXG33D6aYKrdpGfJhKCy_-BjTigluPedjmrke4HbkKvrstUaHSwe2U-rADUf2RnQDw4cn6-cpLpVPIQqq88PqimKNERwS3wMAoEAeNtJW0D5PutqLgzKPE7M6wOzlK7YU7UUM9fHHMqFVYLFq9aQcZuyd1o5U8jQFMGy993aD3zfADp4w_euAjb36rIIuz4HXuAnxeXHQUiJQxWjgkALnehbOC5EEpGEkgsRGD7rl0G3cSkEgV0ztVzU"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity p-8 flex flex-col justify-end">
+<span class="text-tertiary-fixed font-label-bold text-label-bold">COMMERCIAL</span>
+<h4 class="text-white font-headline-md">Tech Hub HQ Lobby</h4>
+</div>
+</div>
+<div class="relative overflow-hidden rounded-xl group">
+<img alt="Modern Kitchen" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A sleek, modern kitchen with custom-painted cabinetry in a deep forest green satin finish. The contrast between the dark cabinets, white marble countertops, and brass hardware is elegant and high-end. The lighting is soft and focused, highlighting the smooth, professional spray-finish of the cabinets." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIiQGV7vBZsRO-GY0akT-clcDKZKO_dTK9hd6G9xv9omFqvG8Ywq4TNg2qFDoAaKUwjZUSvJ8WaxikwgL2FwGcTmcENTZ4g-BrkKuGGxGbTUAidV51OxgS3UVBkj-LiKUKp894SW0Wu9u9YGjxJXJgKPvU2aZxfEZzYbMtrSUBg_B3HEUVNlZnbHMFujzH-2ZbGqNpZY2k5oeH0TPng_fWpS_mZbp6nRmeakyqN01m124sYK-FaPS77xW97roP4Qmn9QHyVSe1yo0"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity p-4 flex flex-col justify-end">
+<h4 class="text-white font-label-bold">Bespoke Kitchen Finish</h4>
+</div>
+</div>
+<div class="relative overflow-hidden rounded-xl group">
+<img alt="Luxury Bedroom" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A luxury master bedroom featuring a textured accent wall behind the bed in a soft gray Venetian plaster style. The lighting is cozy and intimate, with bedside lamps casting long shadows that reveal the hand-crafted texture of the wall. The overall feel is serene, expensive, and masterfully executed." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxDHbrLGgSDzriYhRI4FC4CH2jmqnI-lfP8BiHnOdu7Z4m0sh-XUCegy0R6QvLJPD4KO7oq4n0wXA1uARNGBMuBRYEidXeKgnS-d6AQaDidfXUBr9xCI3NY0eQuQl6dtb2WOcevUutdjkTzDqt7X-VSH-7D8AK295y7zhqI2yjvugfMks-Gpx8slhTUPz0H02ungFTWeWkGJMQsbHG7t_72kx61Uk97V4gVFJKlHeVU9-_C5uWYJSnGwvwVvbAvKk-O7NiqGNT0_E"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity p-4 flex flex-col justify-end">
+<h4 class="text-white font-label-bold">Accent Texture Series</h4>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-24 bg-primary-container">
+<div class="max-w-container-max mx-auto px-margin-desktop text-center">
+<h2 class="text-white font-display-lg text-display-lg-mobile md:text-display-lg mb-8">Ready to Transform Your Space?</h2>
+<p class="text-white/60 mb-12 max-w-2xl mx-auto font-body-lg">Get a free consultation and project estimate from our expert painting team today.</p>
+<div class="flex flex-col sm:flex-row gap-6 justify-center">
+<button class="bg-secondary text-white px-12 py-5 font-button text-button rounded-full active:scale-95 transition-transform hover:shadow-lg hover:shadow-secondary/20">Book a Free Consultation</button>
+<button class="border-2 border-white/20 text-white px-12 py-5 font-button text-button rounded-full active:scale-95 transition-transform hover:bg-white/10">View Service Pricing</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary-container pt-16 pb-8">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop max-w-container-max mx-auto">
+<div class="col-span-1 md:col-span-1">
+<div class="text-headline-md font-headline-md font-bold text-surface mb-6">R.K. Yadav Color Contractor</div>
+<p class="text-on-primary-container/80 text-body-md mb-6">Premium painting solutions for modern spaces, delivering excellence since 2005.</p>
+</div>
+<div>
+<h4 class="text-white font-bold mb-6">Services</h4>
+<ul class="space-y-4">
+<li><a class="text-on-primary-container/80 hover:text-surface transition-colors hover:underline" href="#">Residential Painting</a></li>
+<li><a class="text-on-primary-container/80 hover:text-surface transition-colors hover:underline" href="#">Commercial Painting</a></li>
+<li><a class="text-on-primary-container/80 hover:text-surface transition-colors hover:underline" href="#">Texture Finishes</a></li>
+<li><a class="text-on-primary-container/80 hover:text-surface transition-colors hover:underline" href="#">Wall Decor</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-white font-bold mb-6">Company</h4>
+<ul class="space-y-4">
+<li><a class="text-on-primary-container/80 hover:text-surface transition-colors hover:underline" href="#">Portfolio</a></li>
+<li><a class="text-on-primary-container/80 hover:text-surface transition-colors hover:underline" href="#">Our Process</a></li>
+<li><a class="text-on-primary-container/80 hover:text-surface transition-colors hover:underline" href="#">Testimonials</a></li>
+<li><a class="text-on-primary-container/80 hover:text-surface transition-colors hover:underline" href="#">Contact Us</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-white font-bold mb-6">Legal</h4>
+<ul class="space-y-4">
+<li><a class="text-on-primary-container/80 hover:text-surface transition-colors hover:underline" href="#">Privacy Policy</a></li>
+<li><a class="text-on-primary-container/80 hover:text-surface transition-colors hover:underline" href="#">Terms of Service</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-margin-desktop border-t border-white/10 mt-16 pt-8 text-center text-on-primary-container/60 text-body-md">
+            © 2024 R.K. Yadav Color Contractor. All rights reserved. Premium Painting Solutions.
+        </div>
+</footer>
+<script>
+        // Before/After Slider Logic
+        function initSlider(containerId, afterId, handleId) {
+            const container = document.getElementById(containerId);
+            const after = document.getElementById(afterId);
+            const handle = document.getElementById(handleId);
+
+            let isResizing = false;
+
+            const updateSlider = (x) => {
+                const rect = container.getBoundingClientRect();
+                let position = ((x - rect.left) / rect.width) * 100;
+                
+                if (position < 0) position = 0;
+                if (position > 100) position = 100;
+
+                after.style.clipPath = `inset(0 0 0 ${position}%)`;
+                handle.style.left = `${position}%`;
+            };
+
+            const startResize = () => isResizing = true;
+            const endResize = () => isResizing = false;
+
+            handle.addEventListener('mousedown', startResize);
+            window.addEventListener('mouseup', endResize);
+            window.addEventListener('mousemove', (e) => {
+                if (!isResizing) return;
+                updateSlider(e.clientX);
+            });
+
+            // Touch support
+            handle.addEventListener('touchstart', startResize);
+            window.addEventListener('touchend', endResize);
+            window.addEventListener('touchmove', (e) => {
+                if (!isResizing) return;
+                updateSlider(e.touches[0].clientX);
+            });
+
+            // Initial position (show 50%)
+            after.style.clipPath = `inset(0 0 0 50%)`;
+            handle.style.left = `50%`;
+        }
+
+        initSlider('slider1', 'after1', 'handle1');
+        initSlider('slider2', 'after2', 'handle2');
+    </script>
+</body></html>
